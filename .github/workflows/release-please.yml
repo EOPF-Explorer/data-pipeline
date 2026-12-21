@@ -37,7 +37,7 @@ jobs:
       # (googleapis/release-please#2455). If a release PR ever goes red on
       # `uv sync --locked` again, this run's log will say "No entries modified in
       # $.package[...]" and that jsonpath is what needs revisiting.
-      - uses:  googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+      - uses:  googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # v5.0.2
         id: release
         with:
           config-file: "release-please-config.json"
